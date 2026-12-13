@@ -1,0 +1,27 @@
+# بيئة بايثون
+.venv/
+__pycache__/
+*.pyc
+
+# مفاتيح وبيانات خاصة — عمرها ما تترفع
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+
+# مخرجات الشغل (صوت وفيديو وصور كبيرة)
+out/
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.srt
+*.ass
+*.onnx
+*.ckpt
+*.safetensors
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
